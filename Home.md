@@ -1,0 +1,1 @@
+This is the user manual for users or developers to see how to use RMT (Robot Management Tool).
