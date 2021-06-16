@@ -16,4 +16,7 @@
 - Secondary Development
   - Agent Development
   - RESTful API Development
+    - FastAPI
   - Web Development
+    - Change Password
+    - Vue.js
