@@ -21,3 +21,20 @@ systemctl --user start rmt-agent.service
 ```bash
 systemctl --user stop rmt-agent.service
 ```
+
+# Task Run
+
+TODO
+
+# Note
+
+* RMT can only run in ADLINK ROScube series device now. If you see the following log, that means the device verification does not pass.
+
+```
+Neuron SDK License Manager Version: 1.12.0
+SDK Type: NeuronSDK
+environment variable not defined 
+The pc signature is: xxxx-xxxx-xxxx-xxxx
+If you have any problem about the license key, please contact your agent or FAE.
+Or you can mail to neuronservice@adlinktech.com
+```
