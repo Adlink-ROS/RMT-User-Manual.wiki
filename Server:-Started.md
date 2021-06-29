@@ -12,14 +12,16 @@ Frontend server provides the UI for RMT server.
 rmt-server start
 ```
 
-* Stop server
-
-```bash
-rmt-server stop
-```
-
 * Show server status
 
 ```bash
 rmt-server status
+```
+
+* Open web browser and visit `http://localhost:9527/`. It'll show the web interface for RMT server.
+
+* Stop server
+
+```bash
+rmt-server stop
 ```
