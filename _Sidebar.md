@@ -2,7 +2,7 @@
 - [Installation](https://github.com/Adlink-ROS/RMT-User-Manual/wiki/Installation)
 - Getting Started
   - [Agent: Started](https://github.com/Adlink-ROS/RMT-User-Manual/wiki/Agent:-Started)
-  - Server: Started
+  - [Server: Started](https://github.com/Adlink-ROS/RMT-User-Manual/wiki/Server:-Started)
   - Server: Dashboard
   - [Server: Robots](https://github.com/Adlink-ROS/RMT-User-Manual/wiki/Server:-Robots)
 - Secondary Development
