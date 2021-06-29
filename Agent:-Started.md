@@ -24,7 +24,11 @@ systemctl --user stop rmt-agent.service
 
 # Task Run
 
-TODO
+RMT provides a function to run predefined robot tasks on the agent side.
+
+You can write your own script for tasks and put it under the folder `/opt/adlink/rmt/tasks`.
+
+`/opt/adlink/rmt/tasks/TalkerListener` is a simple example to run ROS 2 talker and listener on the agent.
 
 # Note
 
