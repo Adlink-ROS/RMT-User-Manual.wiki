@@ -8,4 +8,4 @@
 - Secondary Development
   - [Agent Development](https://github.com/Adlink-ROS/RMT-User-Manual/wiki/Agent-Development)
   - [Server Development](https://github.com/Adlink-ROS/RMT-User-Manual/wiki/Server-Development)
-  - Web Development
+  - [Web Development](https://github.com/Adlink-ROS/RMT-User-Manual/wiki/Web-Development)
