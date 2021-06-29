@@ -1,8 +1,22 @@
 # Server
 
+1. Download the latest version of the server from the [the release list of RMT server](https://github.com/Adlink-ROS/rmt_web_devkit/releases)
+2. Uncompress the tar file
+
+```bash
+tar zvxf ./rmt_webserver_<version>.tar.gz
+```
+
+3. Install RMT server. It might take some time.
+
+```bash
+cd rmt_webserver_<version>
+./install.sh
+```
+
 # Agent
 
-1. Download the agent from the [release list of RMT agent](https://github.com/Adlink-ROS/rmt-agent/releases/).
+1. Download the latest version of the agent from [the release list of RMT agent](https://github.com/Adlink-ROS/rmt-agent/releases/).
 2. Provide the agent the executive privilege.
 
 ```bash
