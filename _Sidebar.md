@@ -1,7 +1,5 @@
 - Introduction
-- Installation
-  - RMT Agent
-  - RMT Server
+- [Installation](https://github.com/Adlink-ROS/RMT-User-Manual/wiki/Installation)
 - Getting Started
   - Agent: Started
   - Agent: Task Run
