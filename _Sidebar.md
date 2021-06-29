@@ -1,4 +1,4 @@
-- [Introduction](https://github.com/Adlink-ROS/RMT-User-Manual/wiki)
+- [Home](https://github.com/Adlink-ROS/RMT-User-Manual/wiki)
 - [Installation](https://github.com/Adlink-ROS/RMT-User-Manual/wiki/Installation)
 - Getting Started
   - Agent: Started
@@ -6,11 +6,6 @@
   - Web: Started
   - Web: Dashboard
   - Web: Robots
-    - Control & Edit
-    - Task
-    - Import & Export
-    - WiFi Mode
-    - Bulk Edit
 - Secondary Development
   - Agent Development
   - RESTful API Development
