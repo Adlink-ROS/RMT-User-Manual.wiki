@@ -1,8 +1,7 @@
 - [Home](https://github.com/Adlink-ROS/RMT-User-Manual/wiki)
 - [Installation](https://github.com/Adlink-ROS/RMT-User-Manual/wiki/Installation)
 - Getting Started
-  - Agent: Started
-  - Agent: Task Run
+  - [Agent: Started](https://github.com/Adlink-ROS/RMT-User-Manual/wiki/Agent:-Started)
   - Server: Started
   - Server: Dashboard
   - [Server: Robots](https://github.com/Adlink-ROS/RMT-User-Manual/wiki/Server:-Robots)
