@@ -6,9 +6,8 @@
   - Server: Dashboard
   - [Server: Robots](https://github.com/Adlink-ROS/RMT-User-Manual/wiki/Server:-Robots)
 - Secondary Development
-  - Agent Development
-  - RESTful API Development
-    - FastAPI
+  - [Agent Development](https://github.com/Adlink-ROS/RMT-User-Manual/wiki/Agent-Development)
+  - Server Development
   - Web Development
     - Change Password
     - Vue.js
