@@ -21,6 +21,6 @@ This tool is composed of two parts: server and agent.
 
 Both server and agent use API in the RMT library to communicate with each other.
 
-TODO: Add the architecture picture here.
+![](resource/RMT_system_architecture.png)
 
 RMT provides the source code of server and agent, so you can build your own system easily.
