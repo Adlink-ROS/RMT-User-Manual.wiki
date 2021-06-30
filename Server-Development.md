@@ -1,15 +1,54 @@
+# Introduction
+
+RMT server plays an important role to provide UI to manage all the discovered agents.
+You can use RMT library to build the RMT server.
+Unlike the agent, the RMT library doesn't have any limitation to the device model.
+That is, you can build it on your own server or laptop.
+
+RMT library provides several ways to implement your own server.
+
+* C API: You can use the native C API to write the server.
+* Python 3 API: RMT library also provides Python 3 API, which is transformed by SWIG.
+* FastAPI: If you want to use RESTful API directly, you can try the FastAPI server provided in [rmt_web_devkit](https://github.com/Adlink-ROS/rmt_web_devkit).
+
+# Installation
+
+RMT library can be download from the release page of [RMT-User-Manual](https://github.com/Adlink-ROS/RMT-User-Manual/releases).
+
+After download, install it with apt.
+
+```bash
+sudo apt install ./rmt_library_<version>_amd64.deb
+```
+
+You can remove the RMT library simply by apt.
+
+```bash
+sudo apt remove rmt_library
+```
+
 # C API
 
 The C API is listed in the document below:
 - https://adlink-ros.github.io/RMT-User-Manual/html/rmt__server_8h.html
 
-# Python API
+Here we provide a simple example of how to use C API:
+- https://github.com/Adlink-ROS/rmt_web_devkit/tree/main/examples/C
 
-We have converted the C API to Python API by using Swig, here is the document for Python API:
+To use the RMT library C API, note the following things:
+
+* Include the header files: `#include "rmt_server.h"`
+* Link RMT library in CMakeLists.txt: `target_link_libraries(server_example PRIVATE rmt_server_shared)`
+
+# Python 3 API
+
+We have converted the C API to Python API by using SWIG, here is the document for Python API:
 - https://adlink-ros.github.io/RMT-User-Manual/pydoc/rmt_py_wrapper.html
 
 Please also check server_example.py to learn how to use rmt_py_wrapper:
 - https://github.com/Adlink-ROS/rmt_web_devkit/blob/main/backend/lib/server_example.py
+
+To use the RMT library Python API, remember to import the library: `import rmt_py_wrapper`.
 
 # FastAPI
 
