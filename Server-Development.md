@@ -52,4 +52,13 @@ To use the RMT library Python API, remember to import the library: `import rmt_p
 
 # FastAPI
 
-http://localhost:8080/
+RMT server includes frontend server and backend server, the backend server is implemented by using FastAPI. Once you started the RMT server, the FastAPI will start to listen the RESTful APIs on localhost:8080.
+
+FastAPI provides online interactive API documents by using Swagger UI, please open the link below to check those RESTful APIs:
+- http://0.0.0.0:8080/docs
+
+You can create your own RESTful API by using our web framework - rmt_web_devkit
+- For example, if you want to search the agents in the network, you can implement your discovery function like these [codes](https://github.com/Adlink-ROS/rmt_web_devkit/blob/c3a69373465d48b874a8c0d51d03243b2e6da0c8/backend/app/app/api/api_v1/robots/search.py#L45-L480)
+
+For more information about how to program with FastAPI, please visit the official FastAPI web site: 
+- https://fastapi.tiangolo.com/
