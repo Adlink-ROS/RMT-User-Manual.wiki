@@ -25,3 +25,12 @@ rmt-server status
 ```bash
 rmt-server stop
 ```
+
+# Web Interface
+The web interface of RMT server consists of two pages, Dashboard and Robots.
+
+Dashboard is used to monitor hardware status responsed by agent device.
+
+Robots page is mainly about send request to change configuration of agent and change action of robot task.
+
+![page](resource/page_switch.png)
