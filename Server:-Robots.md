@@ -1,8 +1,19 @@
-# Control & Edit
+# Overview
+
+![robot_overview](resource/robot_overview.png)
+
+1. Agent Configuration Table: List of RMT agent, contains essential specifications of device.
+2. Search: Send request for rescanning RMT agent in current network domain.
+3. Clear: Clear Agent Configuration Table.
+4. Edit: Open Edit panel for changing agent configuration.
+5. Control: Open Control panel to operate device I/O.
+6. Task: Show current task state of agent, open task list to switch action.
+7. WiFi Mode: Modify WiFi Access Point mode setting.
+8. Bulk Edit: Modify multiple agent configuration at the same time.
+
+# Edit
 
 Edit panel is used to set configuration of RMT agent. Pressing "Submit" button at any of tabs will automatically send all configuration in edit panel to specific agent. There are three types of tab which configure system parameter of agent:
-
-![edit&control](resource/robot_edit&control_button.png)
 
 ## General
 
@@ -22,7 +33,8 @@ Edit panel is used to set configuration of RMT agent. Pressing "Submit" button a
 
 ![edit_ipv4](resource/robot_edit_ipv4.png)
 
-## Control
+# Control
+
 Control panel contains device I/O control function that monitor and set state of agent device.
 
 Locate: LED on agent device would be lit up in order to locate specific agent in actual position. This function is only available for ADLINK product that has LED, such as ROSCube-I.
@@ -30,8 +42,7 @@ Locate: LED on agent device would be lit up in order to locate specific agent in
 ![control](resource/robot_control.png)
 
 # Task
-
-The last column at right side of the table shows current status of agent task. Click the selection block, list of available task will pop out. After assigning robot task, the agent will run the shell script with corresponding file name. The default task of RMT agent installed on non-Neuronbot2 device is "talker and listener" with ROS2.
+The last column at right side of the table shows current status of agent task. Click the selection block, list of available task will pop out. After assigning robot task, the agent will run the shell script with corresponding file name. The [default task](https://github.com/Adlink-ROS/RMT-User-Manual/wiki/Agent-Development#add-customized-tasks) of RMT agent installed on non-Neuronbot2 device is "talker and listener" with ROS2.
 
 ![task](resource/robot_task_list.png)
 
