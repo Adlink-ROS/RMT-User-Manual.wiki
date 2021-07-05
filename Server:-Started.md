@@ -27,7 +27,7 @@ rmt-server stop
 ```
 
 # Web Interface
-The web interface of RMT server consists of two pages, Dashboard and Robots.
+The web interface of RMT server consists of two pages, [Dashboard](https://github.com/Adlink-ROS/RMT-User-Manual/wiki/Server:-Dashboard) and [Robots](https://github.com/Adlink-ROS/RMT-User-Manual/wiki/Server:-Robots).
 
 Dashboard is used to monitor hardware status responsed by agent device.
 
