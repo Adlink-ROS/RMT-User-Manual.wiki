@@ -48,7 +48,29 @@ For example, we've created `fetchRobotList()` API for frontend app to send `/rob
     VUE_APP_BASE_API = 'http://127.0.0.1:8080'
     ```
 
-* Username/password of backend server
+* Change default connection port
+
+    The frontend web page default uses port **9527** for HTTP connection. Please go to the file `frontend/vue.config.js` to change the port configuration:
+
+    ```js
+    const port = process.env.port || process.env.npm_config_port || 9527 // dev port
+    ```
+
+    The backend server default uses port **8080** for RESTful API. To change this port configuration, there are two files to be modified:
+
+    - `backend/start_backend.sh`
+
+        ```sh
+        poetry run python app/main.py -i 0.0.0.0 -p 8080
+        ```
+
+    - `frontend/.env.development`
+
+        ```js
+        VUE_APP_BASE_API = 'http://127.0.0.1:8080'
+        ```
+
+* Change default username and password
 
     To change the default username and password of backend server, please modify the **fake_users_db** codes in the file `backend/app/app/core/security.py`
 
