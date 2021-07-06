@@ -7,9 +7,9 @@ That is, you can build it on your own server or laptop.
 
 RMT library provides several ways to implement your own server.
 
-* C API: You can use the native C API to write the server.
-* Python 3 API: RMT library also provides Python 3 API, which is transformed by SWIG.
-* FastAPI: If you want to use RESTful API directly, you can try the FastAPI server provided in [rmt_web_devkit](https://github.com/Adlink-ROS/rmt_web_devkit).
+* [C API](https://github.com/Adlink-ROS/RMT-User-Manual/wiki/Server-Development#c-api): You can use the native C API to write the server.
+* [Python 3 API](https://github.com/Adlink-ROS/RMT-User-Manual/wiki/Server-Development#python-3-api): RMT library also provides Python 3 API, which is transformed by SWIG.
+* [FastAPI](https://github.com/Adlink-ROS/RMT-User-Manual/wiki/Server-Development#fastapi): If you want to use RESTful API directly, you can try the FastAPI server provided in [rmt_web_devkit](https://github.com/Adlink-ROS/rmt_web_devkit).
 
 # Installation
 
