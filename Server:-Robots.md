@@ -2,8 +2,8 @@
 
 ![robot_overview](resource/robot_overview.png)
 
-1. Agent Configuration Table: List of RMT agent, contains essential specifications of device.
-2. Search: Send request for rescanning RMT agent in current network domain.
+1. Agent Configuration Table: List of RMT agents, contains essential specifications of the device.
+2. Search: Send request for rescanning RMT agent in a current network domain.
 3. Clear: Clear Agent Configuration Table.
 4. [Edit](https://github.com/Adlink-ROS/RMT-User-Manual/wiki/Server:-Robots#edit): Open Edit panel for changing agent configuration.
 5. [Control](https://github.com/Adlink-ROS/RMT-User-Manual/wiki/Server:-Robots#control): Open Control panel to operate device I/O.
@@ -13,47 +13,68 @@
 
 # Edit
 
-Edit panel is used to set configuration of RMT agent. Pressing "Submit" button at any of tabs will automatically send all configuration in edit panel to specific agent. There are three types of tab which configure system parameter of agent:
+Edit panel is used to set the configuration of the RMT agent.
+Pressing "Submit" button at any tabs will automatically send all configurations in the edit panel to the specific agent.
+There are three tab types, which configure the system parameters of agent:
 
 ## General
 
-  Change hostname of system on agent.
+Change the system hostname of the agent.
 
 ![edit_general](resource/robot_edit_general.png)
 
 ## WiFi
 
-  Set ssid and password of WiFi connection that connect to AP server of RMT. The "Same as AP server" button is used to set the properties in input blocks to the same value as AP server. The initial property of WiFi connection is similar with RMT AP server, and the priority of agent's WiFi interface connecting to RMT AP server will be the highest. Also, RMT agent will automatically search and try to connect to RMT AP server after setting WiFi configuration.
+Set SSID and password of WiFi connection that connects to AP server of RMT.
+The "Same as AP server" button is used to set the properties in input blocks to the same value as the AP server.
+The initial property of WiFi connection is similar to RMT AP server, and the priority of agent's WiFi interface connecting to RMT AP server will be the highest.
+Also, the RMT agent will automatically search and try to connect to the RMT AP server after setting WiFi configuration.
 
 ![edit_wifi](resource/robot_edit_wifi.png)
 
 ## IPv4
 
-  Set IPv4 address and gateway of current connection. Choose network interface on agent device and fill desired IP configuration in input block. If input blocks involve invalid property, warning notification will show up and the request of set configuration won't be executed. Developer can set static IP of Ethernet or WiFi connection to fix IP address of attached device.
+Set IPv4 address and gateway of the current connection.
+Choose network interface on agent device and fill desired IP configuration in the input block.
+If input blocks involve invalid property, a warning notification will show up and the request of set configuration won't be executed. Developer can set static IP of Ethernet or WiFi connection to fix IP address of the attached device.
 
 ![edit_ipv4](resource/robot_edit_ipv4.png)
 
 # Control
 
-Control panel contains device I/O control function that monitor and set state of agent device.
+The Control panel contains the device I/O control function that monitors and sets the state of agents.
 
-Locate: LED on agent device would be lit up in order to locate specific agent in actual position. This function is only available for ADLINK product that has LED, such as ROSCube-I.
+Locate: LED on agent device would be lit up in order to locate a specific agent in the actual position.
+This function is only available for ADLINK product that has LED, such as ROSCube-I.
 
 ![control](resource/robot_control.png)
 
 # Task
-The last column at right side of the table shows current status of agent task. Click the selection block, list of available task will pop out. After assigning robot task, the agent will run the shell script with corresponding file name. The [default task](https://github.com/Adlink-ROS/RMT-User-Manual/wiki/Agent:-Started#task-run) of RMT agent installed on non-Neuronbot2 device is "talker and listener" with ROS2.
+
+The last column on the right side of the table shows the current status of the agent task.
+Click the selection block, list of available tasks will pop out.
+After assigning the robot task, the agent will run the shell script with the corresponding file name.
+The default task of the RMT agent is "talker and listener" with ROS2.
+You can add your own tasks by following [the tutorial](https://github.com/Adlink-ROS/RMT-User-Manual/wiki/Agent:-Started#task-run).
 
 ![task](resource/robot_task_list.png)
 
 # WiFi Mode
 
-The WiFi mode panel shows current parameter of local AP server which are frequency band, ssid, password and activation switch. If RMT agent have not connected to any WiFi device, developers must search agent device with activating AP server. With activating Access Point mode, agents that automatically connect to hotspot would be in the same network domain as AP server.
+The WiFi mode panel shows the current parameters of the local AP server which are frequency band, SSID, and password.
+This function is useful while your agent doesn't connect to Ethernet and any wireless AP server before.
+The RMT agent contains a default wireless connection, which SSID/password is "RMTserver"/"adlinkros".
+You can use the function to turn the RMT server into AP mode, and the agents will connect to the AP server automatically.
+Then, the agent can be searched and configured after connecting to the AP server.
 
 ![wifi_mode](resource/robot_wifi_mode.png)
 
 # Bulk Edit
 
-The basic usage of Bulk Edit is similar to independent agent Edit panel, but only send desired configuration of current tab when click "Submit" button. Click checkbox of any row on the table, button of Bulk Edit would appear. The Bulk Edit panel can modify configuration of multiple agents at the same time. The additional function on Bulk Edit which is "Sequential IP" in IPv4 serve a different solution when sending request.On manual IP setting, it deliver a sequence of IP address that transfer the last value of IP address into continuous number.
+The basic usage of Bulk Edit is similar to the independent agent Edit panel, but only sends the desired configuration of the current tab when click "Submit" button.
+Click the checkbox of any row on the table, button of Bulk Edit would appear.
+The Bulk Edit panel can modify the configuration of multiple agents at the same time.
+The additional function on Bulk Edit which is "Sequential IP" in IPv4 serve a different solution when sending request.
+On manual IP setting, it delivers a sequence of IP address that transfer the last value of the IP address into continuous numbers.
 
 ![bulk_edit](resource/robot_bulk_edit.png)
