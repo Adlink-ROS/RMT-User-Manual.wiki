@@ -50,16 +50,15 @@ For example, we've created `fetchRobotList()` API for frontend app to send `/rob
 
 * Username/password of backend server
 
-    To change the default username and password of backend server, please modify below codes in the file ```backend/app/app/core/security.py```
+    To change the default username and password of backend server, please modify the **fake_users_db** codes in the file `backend/app/app/core/security.py`
 
-    ```py
-    fake_users_db = {
-        "ros": {
-            "username": "ros",
-            "full_name": "ros",
-            "email": "ros@example.com",
-            "hashed_password": "$2b$12$5Yy4jwGIXsbwM9NMaWloPOfKDsVE2YBH/Uqjrorl28zRY032BcRDu",
-            "disabled": False,
-        }
-    }
-    ```
+    For example, we can use `backend/app/app/core/hash_passwd.py` to hash my newpasswd like below picture:
+
+    ![](resource/web_newpasswd.png)
+
+    Once we get the new hashed password, we can copy it into the fake_users_db along with the *"newname"*.
+
+    **Note**: There are two lines to be configured for the new username.
+
+    ![](resource/web_fakedb.png)
+
