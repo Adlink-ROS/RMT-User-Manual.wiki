@@ -6,6 +6,8 @@ Backend server provides RESTful API server to communicate with agent side.
 
 Frontend server provides the UI for RMT server.
 
+The following commands guide you how to run / stop RMT server.
+
 * Start server
 
 ```bash
@@ -18,19 +20,18 @@ rmt-server start
 rmt-server status
 ```
 
-* Open web browser and visit `http://localhost:9527/`. It'll show the web interface for RMT server.
-
 * Stop server
 
 ```bash
 rmt-server stop
 ```
 
-# Web Interface
-The web interface of RMT server consists of two pages, [Dashboard](https://github.com/Adlink-ROS/RMT-User-Manual/wiki/Server:-Dashboard) and [Robots](https://github.com/Adlink-ROS/RMT-User-Manual/wiki/Server:-Robots).
+# Login RMT server
 
-Dashboard is used to monitor hardware status responsed by agent device.
+Open the web browser and visit `http://localhost:9527/`.
+It'll show the web interface for the RMT server.
 
-Robots page is mainly about send request to change configuration of agent and change action of robot task.
+Enter the user login information to direct to the main page of RMT server.
+The default user ID is "ros", the default password is "adlinkros".
 
-![page](resource/page_switch.png)
+![login](resource/login.png)
