@@ -15,7 +15,13 @@ It'll save your time to implement a prototype.
 However, if you really want to build from scratch, [this API usage](https://adlink-ros.github.io/RMT-User-Manual/html/rmt__agent_8h.html) will be helpful.
 
 The following tutorial will guide you how to add functions to the rmt-agent.
-Before that, refer to [the READEME.md](https://github.com/Adlink-ROS/rmt-agent/blob/main/README.md) to download and build rmt-agent
+Before that, refer to [the READEME](https://github.com/Adlink-ROS/rmt-agent/blob/main/README.md) to download and build rmt-agent
+
+* [Add data info callback](https://github.com/Adlink-ROS/RMT-User-Manual/wiki/Agent-Development#add-data-info-callback)
+* [Add file transfer callback](https://github.com/Adlink-ROS/RMT-User-Manual/wiki/Agent-Development#add-file-transfer-callback)
+* [Run the agent with customized ID](https://github.com/Adlink-ROS/RMT-User-Manual/wiki/Agent-Development#run-the-agent-with-customized-id)
+* [Add customized tasks](https://github.com/Adlink-ROS/RMT-User-Manual/wiki/Agent-Development#add-customized-tasks)
+* [Update the version](https://github.com/Adlink-ROS/RMT-User-Manual/wiki/Agent-Development#update-the-version)
 
 ## Add data info callback
 
