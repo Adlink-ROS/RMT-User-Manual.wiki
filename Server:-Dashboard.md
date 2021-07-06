@@ -1,11 +1,18 @@
-# Login
+# Web Interface
 
-Enter the user login information to direct to the main usage of RMT server. The default user ID is "ros", the default password is "adlinkros".
+The web interface of RMT server consists of two pages, [Dashboard](https://github.com/Adlink-ROS/RMT-User-Manual/wiki/Server:-Dashboard) and [Robots](https://github.com/Adlink-ROS/RMT-User-Manual/wiki/Server:-Robots).
 
-![login](resource/login.png)
+Dashboard is used to monitor hardware status responded by agent device.
+
+Robots page is mainly about sending requests to change the configuration of agents and change the action of robot tasks.
+
+![page](resource/page_switch.png)
 
 # Dashboard
 
-The Dashboard page allows developer to monitor current hardware status of agent device, such as CPU and RAM usage. The main feature of Dashboard is to show the summary of device task in current domain network and configure task name of each agent.
+The Dashboard page allows developers to monitor the current hardware status of agents, such as CPU and RAM usage.
+The main feature of Dashboard is to show the summary of device tasks in the current domain network and configure the task name of each agent.
+
+The Dashboard page will refresh and show the device information in the local network automatically.
 
 ![overview](resource/dashboard_overview.png)
