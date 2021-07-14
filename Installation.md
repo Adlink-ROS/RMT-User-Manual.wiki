@@ -44,6 +44,8 @@ chmod a+x rmt_agent_<version>_<arch>.run
 3. Run the installation
 
 ```bash
+sudo apt update
+sudo apt install libyaml-cpp-dev
 ./rmt_agent_<version>_<arch>.run install
 ```
 
