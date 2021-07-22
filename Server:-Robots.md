@@ -3,10 +3,10 @@
 ![robot_overview](resource/robot_overview.png)
 
 1. Agent Configuration Table: List of RMT agents, contains essential specifications of the device.
-2. Search: Send request for rescanning RMT agent in a current network domain.
+2. Scan: Send request for rescanning RMT agent in a current network domain.
 3. Clear: Clear Agent Configuration Table.
 4. [Edit](https://github.com/Adlink-ROS/RMT-User-Manual/wiki/Server:-Robots#edit): Open Edit panel for changing agent configuration.
-5. [Control](https://github.com/Adlink-ROS/RMT-User-Manual/wiki/Server:-Robots#control): Open Control panel to operate device I/O.
+5. [Locate](https://github.com/Adlink-ROS/RMT-User-Manual/wiki/Server:-Robots#locate): Manipulate the LED switch on agent device.
 6. [Task](https://github.com/Adlink-ROS/RMT-User-Manual/wiki/Server:-Robots#task): Show current task state of agent, open task list to switch action.
 7. [WiFi Mode](https://github.com/Adlink-ROS/RMT-User-Manual/wiki/Server:-Robots#wifi-mode): Modify WiFi Access Point mode setting.
 8. [Bulk Edit](https://github.com/Adlink-ROS/RMT-User-Manual/wiki/Server:-Robots#bulk-edit): Modify multiple agent configuration at the same time.
@@ -40,14 +40,10 @@ If input blocks involve invalid property, a warning notification will show up an
 
 ![edit_ipv4](resource/robot_edit_ipv4.png)
 
-# Control
+# Locate
 
-The Control panel contains the device I/O control function that monitors and sets the state of agents.
-
-Locate: LED on agent device would be lit up in order to locate a specific agent in the actual position.
+LED on agent device would be lit up in order to locate a specific agent in the actual position.
 This function is only available for ADLINK product that has LED, such as ROSCube-I.
-
-![control](resource/robot_control.png)
 
 # Task
 
