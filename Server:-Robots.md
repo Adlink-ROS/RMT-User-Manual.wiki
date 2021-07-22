@@ -42,8 +42,11 @@ If input blocks involve invalid property, a warning notification will show up an
 
 # Locate
 
-LED on agent device would be lit up in order to locate a specific agent in the actual position.
+LED on agent device would be lit up in order to locate a specific agent in the actual position. When locate function is turned on, color of the button will turn blue at the same time.
+
 This function is only available for ADLINK product that has LED, such as ROSCube-I.
+
+![locate](resource/robot_locate.png)
 
 # Task
 
