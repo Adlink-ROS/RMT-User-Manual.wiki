@@ -48,6 +48,13 @@ For example, we've created `fetchRobotList()` API for frontend app to send `/rob
     VUE_APP_BASE_API = 'http://127.0.0.1:8080'
     ```
 
+    If you use the docker container to run the RMT server, you can set the environmental variable and restart the RMT server.
+
+    ```bash
+    export VUE_APP_BASE_API='http://<YOUR_IP>:8080'
+    rmt-server restart
+    ```
+
 * Change default connection port
 
     The frontend web page default uses port **9527** for HTTP connection. Please go to the file `frontend/vue.config.js` to change the port configuration:
